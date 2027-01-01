@@ -1,3 +1,13 @@
+/*
+ * Park data adapted from "Every Park SLC"
+ * https://umap.openstreetmap.fr/en/map/every-park-slc_1354188
+ *
+ * Data © Every Park SLC contributors, Ali Vallarta, City Cast Salt Lake, and OpenStreetMap contributors.
+ * Contains information from Salt Lake County Parks & Recreation.
+ *
+ * This database is made available under the Open Database License (ODbL) 1.0:
+ * https://opendatacommons.org/licenses/odbl/1-0/
+ */
 const PARKS_DATA = [
   {
     "id": "CwGnf",

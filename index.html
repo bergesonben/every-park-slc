@@ -32,6 +32,7 @@
       background: var(--cream);
       color: var(--forest);
       height: 100vh;
+      height: 100dvh; /* keeps the footer above mobile browser toolbars */
       overflow: hidden;
       display: flex;
       flex-direction: column;
@@ -522,25 +523,31 @@
 
     /* ── FOOTER ── */
     footer {
-      height: 32px;
+      min-height: 32px;
+      padding: 6px 16px;
       background: var(--sand);
       border-top: 1px solid #d9cebc;
       display: flex;
       align-items: center;
       justify-content: center;
+      gap: 4px 20px;
+      flex-wrap: wrap;
       flex-shrink: 0;
+      font-size: 0.75rem;
+      line-height: 1.35;
+      text-align: center;
+      color: var(--bark);
     }
     footer a {
-      font-size: 0.75rem;
-      color: var(--stone);
-      text-decoration: none;
+      color: inherit;
       transition: color .15s;
     }
     footer a:hover { color: var(--forest); }
 
     /* ── MOBILE LAYOUT ── */
     @media (max-width: 768px) {
-      footer { display: none; }
+      footer { padding: 5px 12px; font-size: 0.68rem; }
+      .source-link { display: none; }
       /* Header */
       .credit-badge-text { display: none; }
       .credit-badge { padding: 5px 8px; }
@@ -758,7 +765,13 @@
 </div>
 
 <footer>
-  <a href="https://github.com/bergesonben/every-park-slc" target="_blank" rel="noopener">View source on GitHub</a>
+  <p>
+    Contains information from
+    <a href="https://umap.openstreetmap.fr/en/map/every-park-slc_1354188" target="_blank" rel="noopener">Every Park SLC</a>
+    by Ali Vallarta, City Cast Salt Lake and OpenStreetMap contributors, made available under the
+    <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">Open Database License</a>.
+  </p>
+  <a class="source-link" href="https://github.com/bergesonben/every-park-slc" target="_blank" rel="noopener">View source on GitHub</a>
 </footer>
 
 <script src="parks.js"></script>
